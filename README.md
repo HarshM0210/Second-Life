@@ -5,38 +5,6 @@
 
 ---
 
-## Hackathon Context
-
-**Event:** HackOn with Amazon 6.0 — 48-hour Virtual Hackathon  
-**Tool:** Kiro (mandatory AI IDE, kiro.dev)  
-**Stack:** AWS Free Tier + local-first AI (no third-party multimodal API calls, a hard constraint and a pitch point)
-
-### Judging Rubric
-
-| Criterion                     | How we address it                                                                             |
-| ----------------------------- | --------------------------------------------------------------------------------------------- |
-| **Quality of Presentation**   | Persona Story (Priya), live Green Coin ticker, Health Card visual, market-state demo moment   |
-| **Quality of Implementation** | 5 working FastAPI services + React frontends; 600+ tests green across all modules             |
-| **Technical Architecture**    | Async pipelines, event-sourced ledger, append-only contracts, graceful degradation throughout |
-| **Futuristic Vision**         | EU DPP readiness, India GCP integration, LinUCB bandit, multimodal pricing, real LCA data     |
-
-### Organizer Pillar → Module Mapping
-
-| Organizer pillar                                              | Our module                      |
-| ------------------------------------------------------------- | ------------------------------- |
-| AI Grading (instant, <2s/item, no manual inspection)          | Module 1                        |
-| Smart Routing (resell / refurbish / P2P / donate / recycle)   | Module 1 routing + Module 5 P2P |
-| Trust Layer ("Product Health Card")                           | Module 1 output                 |
-| Fraud Detection (wardrobing via consent-based Social Connect) | Module 1 fraud layer            |
-| Personalised Recommendations for Renewed products             | Module 2                        |
-| Return Prevention (predict before purchase)                   | Module 3                        |
-| Sustainable Incentives / Green Credits                        | Module 4                        |
-| Peer-to-Peer Resale inside Amazon's ecosystem                 | Module 5                        |
-
-We hit every pillar and add Green Credits, a deliberate over-delivery on the "Think Big" axis.
-
----
-
 ## System Architecture Overview
 
 ```
