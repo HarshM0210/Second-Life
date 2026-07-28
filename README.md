@@ -1,6 +1,6 @@
 # Second Life
 
-> AI-powered returns, grading, fraud detection, and sustainable resale for the Amazon ecosystem.
+> AI-powered returns, grading, fraud detection, and sustainable resale for the E-Commerce ecosystem.
 > **Every returned or unused product automatically finds its next best owner.**
 
 ---
