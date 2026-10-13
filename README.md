@@ -1,5 +1,7 @@
 # Second Life
 
+**Amazon HackOn 2026**
+
 > AI-powered returns, grading, fraud detection, and sustainable resale for the E-Commerce ecosystem.
 > **Every returned or unused product automatically finds its next best owner.**
 
